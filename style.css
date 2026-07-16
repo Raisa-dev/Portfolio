@@ -1,13 +1,12 @@
 :root {
-  --background: #fffaf7;
+  --background: #fdf2f6;
   --surface: #ffffff;
   --text: #1a1a1a;
   --muted: #6b6b6b;
-  --accent: #d98a76;
   --pink-one: #f6dbe4;
-  --pink-two: #f6ddd2;
-  --secondary: #c96f5c;
-  --border: #f0e4e0;
+  --pink-two: #eeb8cc;
+  --secondary: #c4577c;
+  --border: #f0d9e2;
 }
 
 * {
@@ -40,7 +39,7 @@ img {
   background: var(--surface);
   padding: 32px 36px 44px;
   border: none;
-  border-radius: 20px;
+  border-radius: 0;
   box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
 }
 
@@ -102,14 +101,14 @@ h1 {
 .button {
   display: inline-block;
   padding: 13px 24px;
-  border-radius: 8px;
+  border-radius: 0;
   text-decoration: none;
   font-weight: 700;
-  transition: transform 0.15s ease, opacity 0.15s ease;
+  transition: opacity 0.15s ease;
 }
 
 .button:hover {
-  transform: translateY(-2px);
+  opacity: 0.85;
 }
 
 .button.primary {
@@ -123,9 +122,9 @@ h1 {
 }
 
 .hero-card {
-  background: var(--pink-two);
+  background: var(--pink-one);
   padding: 22px 24px;
-  border-radius: 16px;
+  border-radius: 0;
 }
 
 .hero-card h2 {
@@ -186,10 +185,10 @@ h1 {
 .card {
   background: var(--pink-one);
   border: none;
-  border-radius: 16px;
+  border-radius: 0;
   padding: 24px;
   box-shadow: none;
-  transition: transform 0.15s ease;
+  transition: opacity 0.15s ease;
 }
 
 .card:nth-child(even) {
@@ -197,7 +196,7 @@ h1 {
 }
 
 .card:hover {
-  transform: translateY(-3px);
+  opacity: 0.9;
 }
 
 .card h3 {
@@ -227,7 +226,7 @@ h1 {
 }
 
 .contact-links a:hover {
-  color: var(--accent);
+  color: var(--text);
 }
 
 @media (max-width: 760px) {

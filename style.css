@@ -3,9 +3,10 @@
   --surface: #ffffff;
   --text: #1a1a1a;
   --muted: #6b6b6b;
-  --accent: #e8a798;
-  --accent-soft: #f7dfe5;
-  --secondary: #d98a76;
+  --accent: #d98a76;
+  --pink-one: #f6dbe4;
+  --pink-two: #f6ddd2;
+  --secondary: #c96f5c;
   --border: #f0e4e0;
 }
 
@@ -39,7 +40,7 @@ img {
   background: var(--surface);
   padding: 32px 36px 44px;
   border: none;
-  border-radius: 28px;
+  border-radius: 20px;
   box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
 }
 
@@ -70,9 +71,9 @@ img {
 .eyebrow {
   margin: 0 0 8px;
   color: var(--secondary);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 
@@ -100,8 +101,8 @@ h1 {
 
 .button {
   display: inline-block;
-  padding: 13px 22px;
-  border-radius: 999px;
+  padding: 13px 24px;
+  border-radius: 8px;
   text-decoration: none;
   font-weight: 700;
   transition: transform 0.15s ease, opacity 0.15s ease;
@@ -112,19 +113,19 @@ h1 {
 }
 
 .button.primary {
-  background: var(--accent);
+  background: var(--secondary);
   color: white;
 }
 
 .button.secondary {
-  background: var(--accent-soft);
+  background: var(--pink-one);
   color: var(--secondary);
 }
 
 .hero-card {
-  background: var(--accent-soft);
+  background: var(--pink-two);
   padding: 22px 24px;
-  border-radius: 22px;
+  border-radius: 16px;
 }
 
 .hero-card h2 {
@@ -161,17 +162,19 @@ h1 {
 .pill-group {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 18px;
   margin-top: 18px;
 }
 
 .pill {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  padding: 8px 14px;
+  background: none;
+  border: none;
+  border-bottom: 2px solid var(--secondary);
+  border-radius: 0;
+  padding: 0 0 4px;
   color: var(--text);
   font-size: 0.95rem;
+  font-weight: 600;
 }
 
 .card-grid {
@@ -181,12 +184,16 @@ h1 {
 }
 
 .card {
-  background: var(--accent-soft);
+  background: var(--pink-one);
   border: none;
-  border-radius: 22px;
+  border-radius: 16px;
   padding: 24px;
   box-shadow: none;
   transition: transform 0.15s ease;
+}
+
+.card:nth-child(even) {
+  background: var(--pink-two);
 }
 
 .card:hover {

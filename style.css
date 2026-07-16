@@ -1,12 +1,12 @@
 :root {
-  --background: #f5f7fb;
+  --background: #fffaf7;
   --surface: #ffffff;
-  --text: #111827;
-  --muted: #6b7280;
-  --accent: #4f46e5;
-  --accent-soft: #eef2ff;
-  --secondary: #0f766e;
-  --border: #eceff4;
+  --text: #1a1a1a;
+  --muted: #6b6b6b;
+  --accent: #e8a798;
+  --accent-soft: #f7dfe5;
+  --secondary: #d98a76;
+  --border: #f0e4e0;
 }
 
 * {
@@ -19,7 +19,7 @@ html {
 
 body {
   margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
   background: var(--background);
   color: var(--text);
   line-height: 1.7;
@@ -36,10 +36,10 @@ img {
 }
 
 .hero {
-  background: rgba(255, 255, 255, 0.95);
-  padding: 28px 32px 40px;
-  border: 1px solid rgba(17, 24, 39, 0.04);
-  border-radius: 24px;
+  background: var(--surface);
+  padding: 32px 36px 44px;
+  border: none;
+  border-radius: 28px;
   box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
 }
 
@@ -57,7 +57,7 @@ img {
 }
 
 .top-nav a:hover {
-  color: var(--accent);
+  color: var(--secondary);
 }
 
 .hero-content {
@@ -69,17 +69,19 @@ img {
 
 .eyebrow {
   margin: 0 0 8px;
-  color: var(--accent);
+  color: var(--secondary);
   font-size: 0.95rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 
 h1 {
   margin: 0 0 12px;
-  font-size: clamp(2.2rem, 4vw, 3.4rem);
-  line-height: 1.1;
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  font-weight: 700;
   color: var(--text);
 }
 
@@ -98,10 +100,15 @@ h1 {
 
 .button {
   display: inline-block;
-  padding: 12px 18px;
+  padding: 13px 22px;
   border-radius: 999px;
   text-decoration: none;
   font-weight: 700;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
 }
 
 .button.primary {
@@ -111,13 +118,13 @@ h1 {
 
 .button.secondary {
   background: var(--accent-soft);
-  color: var(--accent);
+  color: var(--secondary);
 }
 
 .hero-card {
   background: var(--accent-soft);
-  padding: 20px 22px;
-  border-radius: 18px;
+  padding: 22px 24px;
+  border-radius: 22px;
 }
 
 .hero-card h2 {
@@ -133,12 +140,14 @@ h1 {
 }
 
 .section {
-  padding: 40px 0 0;
+  padding: 48px 0 0;
 }
 
 .section h2 {
   margin: 0 0 14px;
-  font-size: 1.35rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
   color: var(--text);
   border-bottom: none;
   padding-bottom: 0;
@@ -160,7 +169,7 @@ h1 {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 999px;
-  padding: 8px 12px;
+  padding: 8px 14px;
   color: var(--text);
   font-size: 0.95rem;
 }
@@ -172,16 +181,22 @@ h1 {
 }
 
 .card {
-  background: var(--surface);
+  background: var(--accent-soft);
   border: none;
-  border-radius: 18px;
-  padding: 20px;
-  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.03);
+  border-radius: 22px;
+  padding: 24px;
+  box-shadow: none;
+  transition: transform 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
 }
 
 .card h3 {
   margin-top: 0;
   color: var(--secondary);
+  font-weight: 700;
 }
 
 .skill-list {
@@ -199,13 +214,13 @@ h1 {
 }
 
 .contact-links a {
-  color: var(--accent);
+  color: var(--secondary);
   text-decoration: none;
   font-weight: 700;
 }
 
 .contact-links a:hover {
-  color: var(--secondary);
+  color: var(--accent);
 }
 
 @media (max-width: 760px) {

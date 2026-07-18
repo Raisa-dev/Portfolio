@@ -2,7 +2,7 @@
 
 My personal portfolio website, built as a project to practice HTML & CSS and to learn the full workflow of building and deploying a website with Git and GitHub Pages.
 
-🔗 **Live site:** [raisa-dev.github.io/Portfolio](https://raisa-dev.github.io/Portfolio/)
+🔗 **Live site:** [raisa-dev.github.io](https://raisa-dev.github.io/)
 
 ## About
 

@@ -1,132 +1,267 @@
+
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Portfolio of Raisa Amin, a business-minded web developer exploring startups, edtech, and digital products."
-    />
-    <title>Raisa Amin | Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <div class="page-shell">
-      <header class="hero">
-        <nav class="top-nav" aria-label="Main navigation">
-          <a href="#about">About</a>
-          <a href="#experience">Experience</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
-        </nav>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raisa Amin</title>
+<meta name="description" content="Portfolio of Raisa Amin.">
 
-        <div class="hero-content">
-          <div>
-            <p class="eyebrow">Web Developer • Startup Enthusiast</p>
-            <h1>Hi, I’m Raisa Amin.</h1>
-            <p class="lead">
-              I’m a business graduate turning toward web development, with a growing interest in
-              creating useful digital experiences for communities, education, and early-stage
-              startups.
-            </p>
-            <div class="hero-actions">
-              <a class="button primary" href="#projects">See projects</a>
-              <a class="button secondary" href="#contact">Get in touch</a>
-            </div>
-          </div>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
-          <aside class="hero-card" aria-label="Current focus">
-            <h2>Currently</h2>
-            <ul>
-              <li>Learning HTML, CSS, JavaScript, and Git</li>
-              <li>Building in public and sharing progress</li>
-              <li>Exploring edtech and startup ecosystems</li>
-            </ul>
-          </aside>
-        </div>
-      </header>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext x='16' y='24' font-size='24' text-anchor='middle'%3E%E2%9D%A4%EF%B8%8F%3C/text%3E%3C/svg%3E">
 
-      <main>
-        <section id="about" class="section">
-          <h2>About</h2>
-          <p>
-            I hold an International Business degree from LAB University of Applied Sciences and have
-            spent time supporting startup communities and customer-facing work. I’m now channeling
-            that experience into web development and building digital products that are thoughtful,
-            practical, and people-centered.
-          </p>
-          <div class="pill-group">
-            <span class="pill">International Business</span>
-            <span class="pill">Community Building</span>
-            <span class="pill">Edtech</span>
-            <span class="pill">Web Development</span>
-          </div>
-        </section>
+<style>
+  :root{
+    --bg: #F9F6EE;
+    --ink: #1C1B19;
+    --ink-soft: #6E665C;
+    --heart: #D9647E;
+    --max: 640px;
+  }
 
-        <section id="experience" class="section">
-          <h2>Experience</h2>
-          <div class="card-grid">
-            <article class="card">
-              <h3>Community Coordinator — Arctic Startup</h3>
-              <p>
-                Supported community coordination for Arctic15, one of Finland’s leading tech
-                events.
-              </p>
-            </article>
-            <article class="card">
-              <h3>Customer Success — Upsy</h3>
-              <p>
-                Worked closely with customers and internal teams to help build a strong startup
-                experience.
-              </p>
-            </article>
-          </div>
-        </section>
+  *{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; }
 
-        <section id="projects" class="section">
-          <h2>Projects</h2>
-          <div class="card-grid">
-            <article class="card">
-              <h3>Vocalo AI</h3>
-              <p>
-                Founder of an edtech startup focused on language learning and accessible learning
-                experiences.
-              </p>
-            </article>
-            <article class="card">
-              <h3>Portfolio Site</h3>
-              <p>
-                This personal website is a growing showcase of my work, interests, and journey into
-                web development.
-              </p>
-            </article>
-          </div>
-        </section>
+  body{
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
 
-        <section id="skills" class="section">
-          <h2>Skills</h2>
-          <ul class="skill-list">
-            <li>Event coordination and community building</li>
-            <li>Customer success and relationship management</li>
-            <li>Startup ecosystem awareness</li>
-            <li>Currently learning: HTML, CSS, JavaScript, and Git</li>
-          </ul>
-        </section>
+  a{ color: var(--ink); }
+  ::selection{ background: var(--heart); color: #fff; }
 
-        <section id="contact" class="section">
-          <h2>Contact</h2>
-          <p>
-            If you’re interested in collaboration, startup communities, or building something new,
-            feel free to connect.
-          </p>
-          <div class="contact-links">
-            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
-            <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
-            <a href="mailto:hello@example.com">Email</a>
-          </div>
-        </section>
-      </main>
+  .wrap{
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 90px 24px 120px;
+  }
+
+  .avatar{
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    background: #D9D4C6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 26px;
+    color: var(--ink);
+    margin-bottom: 28px;
+    /* Swap for: <img src="your-photo.jpg" class="avatar" style="object-fit:cover;"> */
+  }
+
+  h1{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 34px;
+    margin: 0 0 14px;
+  }
+
+  .tagline{
+    font-size: 18px;
+    max-width: 480px;
+    margin: 0 0 32px;
+  }
+
+  nav{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin-bottom: 56px;
+    font-weight: 500;
+    font-size: 15px;
+  }
+
+  nav a{
+    text-decoration: none;
+    color: var(--ink);
+    padding-bottom: 3px;
+    border-bottom: 1.5px solid transparent;
+    transition: border-color .15s ease;
+  }
+
+  nav a:hover{ border-color: var(--ink); }
+
+  section{ margin-bottom: 52px; scroll-margin-top: 40px; }
+
+  h2{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    margin: 0 0 18px;
+  }
+
+  p{ margin: 0 0 16px; }
+  p:last-child{ margin-bottom: 0; }
+
+  ul.plain{ margin: 0; padding: 0; list-style: none; }
+  ul.plain li{ margin-bottom: 14px; }
+  ul.plain li:last-child{ margin-bottom: 0; }
+  ul.plain li b{ font-weight: 600; }
+
+  .card{
+    border: 1.5px solid var(--ink);
+    padding: 16px 18px;
+    margin-bottom: 12px;
+  }
+  .card:last-child{ margin-bottom: 0; }
+  .card .label{ font-weight: 600; font-size: 14.5px; margin-bottom: 4px; }
+  .card .body{ font-size: 14px; }
+
+  .tags{ display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag{
+    border: 1.5px solid var(--ink);
+    border-radius: 100px;
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  .findme{ font-size: 15px; }
+  .findme a{
+    text-decoration: none;
+    margin-right: 24px;
+    font-weight: 500;
+  }
+  .findme a:hover{ color: var(--heart); }
+
+  @media (max-width: 480px){
+    .wrap{ padding: 60px 20px 90px; }
+    h1{ font-size: 28px; }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    .heart-particle{ display: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <div class="avatar">RA</div>
+
+  <h1>Raisa Amin</h1>
+  <p class="tagline">business grad, exploring edtech and startups ~</p>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#previously">Previously</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>Hi, I'm Raisa! 🤍</p>
+    <p>I love learning, meeting new people, and figuring out how to make something genuinely useful.</p>
+    <p>One of my projects is Vocalo AI, an AI-powered spoken English tutor built for IELTS prep students, helping them gain fluency and confidence through real conversation. It's part of why I believe edtech done well doesn't just teach, it makes people feel capable.</p>
+    <p>I think a lot about how learning shapes confidence, and how little of that has to do with intelligence. This belief shapes what I work on.</p>
+    <p>I was born in Saudi Arabia, am originally from Bangladesh, and now live in Finland.</p>
+    <p>Outside of work, I'm learning new languages (currently Spanish), reading, and spending time with people I'm close to. I also care a lot about nonprofit work, and hope to weave more of it into what I build.</p>
+  </section>
+
+  <section id="previously">
+    <h2>Previously</h2>
+    <ul class="plain">
+      <li><b>Customer Success — Upsy.</b> A Finnish SaaS startup, where I learned what it takes to support users, iterate fast, and grow a product alongside a great team.</li>
+      <li><b>Arctic15.</b> Supported community coordination for one of Finland's leading tech events.</li>
+      <li><b>Freelance writing</b> across a few different sectors.</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul class="plain">
+      <li><b>Vocalo AI.</b> An edtech project exploring AI-driven conversation practice.</li>
+    </ul>
+  </section>
+
+  <section id="believe">
+    <h2>A few things I believe</h2>
+    <div class="card">
+      <div class="label">Small kindnesses compound.</div>
+      <div class="body">The way you make someone feel usually matters more than what you actually did for them.</div>
     </div>
-  </body>
+    <div class="card">
+      <div class="label">Show up for people, then iterate.</div>
+      <div class="body">Support first, perfect later.</div>
+    </div>
+    <div class="card">
+      <div class="label">Build things that give back.</div>
+      <div class="body">Product and nonprofit work aren't as far apart as people think.</div>
+    </div>
+  </section>
+
+  <section id="toolkit">
+    <h2>Toolkit</h2>
+    <div class="tags">
+      <span class="tag">Customer success</span>
+      <span class="tag">Community building</span>
+      <span class="tag">HTML / CSS / JS</span>
+      <span class="tag">Git</span>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Find me</h2>
+    <div class="findme">
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener">🔗 LinkedIn</a>
+      <a href="https://github.com/" target="_blank" rel="noopener">💻 GitHub</a>
+      <a href="mailto:hello@example.com">💌 Email</a>
+    </div>
+  </section>
+
+</div>
+
+<script>
+(function(){
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (window.matchMedia('(hover: none)').matches) return;
+
+  let lastTime = 0;
+  const throttleMs = 90;
+
+  document.addEventListener('mousemove', (e) => {
+    const now = Date.now();
+    if (now - lastTime < throttleMs) return;
+    lastTime = now;
+
+    const heart = document.createElement('span');
+    heart.className = 'heart-particle';
+    heart.textContent = '♥';
+    heart.style.cssText = `
+      position: fixed;
+      left: ${e.clientX}px;
+      top: ${e.clientY}px;
+      pointer-events: none;
+      font-size: ${10 + Math.random() * 6}px;
+      color: #D9647E;
+      opacity: 0.75;
+      z-index: 9999;
+      transform: translate(-50%, -50%);
+      transition: transform 0.8s ease-out, opacity 0.8s ease-out;
+    `;
+    document.body.appendChild(heart);
+
+    requestAnimationFrame(() => {
+      heart.style.transform = `translate(-50%, -140%) scale(0.6)`;
+      heart.style.opacity = '0';
+    });
+
+    setTimeout(() => heart.remove(), 850);
+  });
+})();
+</script>
+
+</body>
 </html>
